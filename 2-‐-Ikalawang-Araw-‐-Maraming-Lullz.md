@@ -2,7 +2,8 @@
 Kulangang Lalim
 # IX - ᜇᜎᜈ᜔ᜇᜈᜋᜈ᜔
 Dalandanaman
-# X - 
+# X - ᜐᜅᜈ᜔ᜇᜀᜈ᜔
+Sangandaan
 # XI - 
 # XII - 
 # XIII - 
