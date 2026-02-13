@@ -4,7 +4,8 @@ Kulangang Lalim
 Dalandanaman
 # X - ᜐᜅᜈ᜔ᜇᜀᜈ᜔
 Sangandaan
-# XI - 
+# XI - ᜑᜇ᜔ᜎᜅ᜔ ᜈ ᜋᜇ᜔ᜎᜅ᜔
+Hadlang na madlang
 # XII - 
 # XIII - 
 # XIV - 
