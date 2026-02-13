@@ -6,7 +6,8 @@ Dalandanaman
 Sangandaan
 # XI - ᜑᜇ᜔ᜎᜅ᜔ ᜈ ᜋᜇ᜔ᜎᜅ᜔
 Hadlang na madlang
-# XII - 
+# XII - ᜉ᜔ᜇᜂ ᜈᜓ ᜈᜇ
+Fray no Nara
 # XIII - 
 # XIV - 
 # XV - 
