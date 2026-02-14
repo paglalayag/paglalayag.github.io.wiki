@@ -8,6 +8,8 @@ Sangandaan
 Hadlang na madlang
 # XII - ᜉ᜔ᜇᜂ ᜈᜓ ᜈᜇ
 Fray no Nara
+
+ - Blue Cliff Records: 54, 36 
 # XIII - 
 # XIV - 
 # XV - 
