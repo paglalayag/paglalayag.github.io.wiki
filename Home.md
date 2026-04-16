@@ -11,6 +11,8 @@ This may be helpful for those not familiar with the form:
 
 [Source](https://www.dbu.edu/mitchell/post-colonial-resources/magical.html)
 
+[Another nice overview](https://avidbards.com/2025/03/28/understanding-magical-realism/)
+
 # Style notes & reader guidance
 
 Right now, early chapters are with beta readers and I'm still deciding how to handle footnotes, etc.
